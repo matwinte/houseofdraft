@@ -16,8 +16,9 @@ func main() {
 	}
 
 	a := app.New()
+	a.Settings().SetTheme(dragonTheme{})
 	w := a.NewWindow("House of Draft")
-	w.SetContent(BuildUI(data, dataPath))
+	w.SetContent(BuildUI(data, dataPath, w))
 	w.Resize(fyne.NewSize(900, 700))
 	w.ShowAndRun()
 }

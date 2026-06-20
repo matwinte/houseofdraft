@@ -13,6 +13,7 @@ type Player struct {
 	Name          string         `json:"name"`
 	ImageName     string         `json:"imageName"`
 	EpisodeScores map[string]int `json:"episodeScores"`
+	Eliminated    bool           `json:"eliminated"`
 }
 
 // EpisodeScore returns the points earned on the given episode date (YYYY-MM-DD).
