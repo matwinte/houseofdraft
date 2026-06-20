@@ -1,0 +1,40 @@
+{
+  "teams": [
+    {
+      "id": "matt",
+      "name": "Matt's Team",
+      "players": [
+        { "id": "daemon_targaryen", "name": "Daemon", "imageName": "Daemon_Targaryen.png", "episodeScores": {} },
+        { "id": "rhaenyra_targaryen", "name": "Rhaenyra", "imageName": "", "episodeScores": {} },
+        { "id": "vhagar", "name": "Vhagar", "imageName": "", "episodeScores": {} }
+      ]
+    },
+    {
+      "id": "team-b",
+      "name": "Team B",
+      "players": [
+        { "id": "b1", "name": "Player B1", "imageName": "", "episodeScores": {} },
+        { "id": "b2", "name": "Player B2", "imageName": "", "episodeScores": {} },
+        { "id": "b3", "name": "Player B3", "imageName": "", "episodeScores": {} }
+      ]
+    },
+    {
+      "id": "team-c",
+      "name": "Team C",
+      "players": [
+        { "id": "c1", "name": "Player C1", "imageName": "", "episodeScores": {} },
+        { "id": "c2", "name": "Player C2", "imageName": "", "episodeScores": {} },
+        { "id": "c3", "name": "Player C3", "imageName": "", "episodeScores": {} }
+      ]
+    },
+    {
+      "id": "team-d",
+      "name": "Team D",
+      "players": [
+        { "id": "d1", "name": "Player D1", "imageName": "", "episodeScores": {} },
+        { "id": "d2", "name": "Player D2", "imageName": "", "episodeScores": {} },
+        { "id": "d3", "name": "Player D3", "imageName": "", "episodeScores": {} }
+      ]
+    }
+  ]
+}
