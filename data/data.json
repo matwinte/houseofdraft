@@ -1,110 +1,123 @@
 {
   "teams": [
     {
+      "id": "dunn",
+      "name": "Dunn's Team",
+      "players": [
+        {
+          "id": "vermithor",
+          "name": "Vermithor",
+          "imageName": "",
+          "episodeScores": {},
+          "eliminated": false
+        },
+        {
+          "id": "alyn",
+          "name": "Alyn of Hull",
+          "imageName": "",
+          "episodeScores": {
+            "2026-06-21": 7
+          },
+          "eliminated": false
+        },
+        {
+          "id": "alicent",
+          "name": "Lady Alicent",
+          "imageName": "",
+          "episodeScores": {},
+          "eliminated": false
+        }
+      ]
+    },
+    {
+      "id": "stomp",
+      "name": "Stomper's Team",
+      "players": [
+        {
+          "id": "vhagar",
+          "name": "Vhagar",
+          "imageName": "",
+          "episodeScores": {
+            "2026-06-28": 9
+          },
+          "eliminated": false
+        },
+        {
+          "id": "aemond",
+          "name": "Aemond",
+          "imageName": "",
+          "episodeScores": {
+            "2026-06-28": 9
+          },
+          "eliminated": false
+        },
+        {
+          "id": "rhaenyra",
+          "name": "Rhaenyra",
+          "imageName": "",
+          "episodeScores": {
+            "2026-06-28": 1
+          },
+          "eliminated": false
+        }
+      ]
+    },
+    {
+      "id": "johnny",
+      "name": "Johnny's Team",
+      "players": [
+        {
+          "id": "caraxees",
+          "name": "Caraxees",
+          "imageName": "",
+          "episodeScores": {},
+          "eliminated": false
+        },
+        {
+          "id": "cole",
+          "name": "Sir Criston Cole",
+          "imageName": "",
+          "episodeScores": {},
+          "eliminated": false
+        },
+        {
+          "id": "rhaena",
+          "name": "Rhaena",
+          "imageName": "",
+          "episodeScores": {},
+          "eliminated": false
+        }
+      ]
+    },
+    {
       "id": "matt",
       "name": "Matt's Team",
       "players": [
         {
-          "id": "daemon_targaryen",
+          "id": "syrax",
+          "name": "Syrax",
+          "imageName": "",
+          "episodeScores": {},
+          "eliminated": false
+        },
+        {
+          "id": "daemon",
           "name": "Daemon",
-          "imageName": "Daemon_Targaryen.png",
-          "episodeScores": {},
+          "imageName": "",
+          "episodeScores": {
+            "2026-06-21": 2,
+            "2026-06-28": 7
+          },
           "eliminated": false
         },
         {
-          "id": "seasmoke",
-          "name": "Rhaenyra",
-          "imageName": "seasmoke.png",
-          "episodeScores": {},
-          "eliminated": false
-        },
-        {
-          "id": "vhagar",
-          "name": "Vhagar",
-          "imageName": "vhagar.png",
-          "episodeScores": {},
-          "eliminated": false
-        }
-      ]
-    },
-    {
-      "id": "team-b",
-      "name": "Team B",
-      "players": [
-        {
-          "id": "b1",
-          "name": "Player B1",
+          "id": "sharako",
+          "name": "Sharako Lohar",
           "imageName": "",
-          "episodeScores": {},
-          "eliminated": false
-        },
-        {
-          "id": "b2",
-          "name": "Player B2",
-          "imageName": "",
-          "episodeScores": {},
-          "eliminated": false
-        },
-        {
-          "id": "b3",
-          "name": "Player B3",
-          "imageName": "",
-          "episodeScores": {},
-          "eliminated": false
-        }
-      ]
-    },
-    {
-      "id": "team-c",
-      "name": "Team C",
-      "players": [
-        {
-          "id": "c1",
-          "name": "Player C1",
-          "imageName": "",
-          "episodeScores": {},
-          "eliminated": false
-        },
-        {
-          "id": "c2",
-          "name": "Player C2",
-          "imageName": "",
-          "episodeScores": {},
-          "eliminated": false
-        },
-        {
-          "id": "c3",
-          "name": "Player C3",
-          "imageName": "",
-          "episodeScores": {},
-          "eliminated": false
-        }
-      ]
-    },
-    {
-      "id": "team-d",
-      "name": "Team D",
-      "players": [
-        {
-          "id": "d1",
-          "name": "Player D1",
-          "imageName": "",
-          "episodeScores": {},
-          "eliminated": false
-        },
-        {
-          "id": "d2",
-          "name": "Player D2",
-          "imageName": "",
-          "episodeScores": {},
-          "eliminated": false
-        },
-        {
-          "id": "d3",
-          "name": "Player D3",
-          "imageName": "",
-          "episodeScores": {},
-          "eliminated": false
+          "episodeScores": {
+            "2026-06-21": 7
+          },
+          "eliminated": true
         }
       ]
     }

@@ -64,6 +64,29 @@ func styledButton(btn *widget.Button, style buttonStyle) fyne.CanvasObject {
 	return container.NewThemeOverride(btn, style)
 }
 
+// scrollCatcher is a transparent fullscreen overlay that captures two-finger
+// scroll events from anywhere in the window and forwards them to target.
+// Because it implements only desktop.Scrollable (not fyne.Tappable), tap and
+// hover events fall through to the widgets underneath it in the stack.
+type scrollCatcher struct {
+	widget.BaseWidget
+	target *container.Scroll
+}
+
+func newScrollCatcher(target *container.Scroll) *scrollCatcher {
+	s := &scrollCatcher{target: target}
+	s.ExtendBaseWidget(s)
+	return s
+}
+
+func (s *scrollCatcher) CreateRenderer() fyne.WidgetRenderer {
+	return widget.NewSimpleRenderer(canvas.NewRectangle(color.Transparent))
+}
+
+func (s *scrollCatcher) Scrolled(ev *fyne.ScrollEvent) {
+	s.target.Scrolled(ev)
+}
+
 // BuildUI assembles the full scoreboard window content for the given data,
 // saving to dataPath after every change. win is the parent for dialogs
 // (e.g. the elimination confirmation).
@@ -72,7 +95,8 @@ func BuildUI(data *ScoreData, dataPath string, win fyne.Window) fyne.CanvasObjec
 	for i, team := range data.Teams {
 		teamCards[i] = withTeamBorder(buildTeamCard(data, team, dataPath, win))
 	}
-	return container.NewGridWithColumns(2, teamCards...)
+	scroll := container.NewScroll(container.NewGridWithColumns(2, teamCards...))
+	return container.NewStack(scroll, newScrollCatcher(scroll))
 }
 
 // withTeamBorder draws a colored outline on all four sides of a team card.
@@ -171,11 +195,9 @@ func buildPlayerRow(data *ScoreData, team *Team, player *Player, dataPath string
 // stacked on top) along with a function that toggles that overlay.
 func buildPlayerImage(player *Player) (fyne.CanvasObject, func(eliminated bool)) {
 	var img *canvas.Image
-	if player.ImageName != "" {
-		imagePath := fmt.Sprintf("./images/%s", player.ImageName)
-		if _, err := os.Stat(imagePath); err == nil {
-			img = canvas.NewImageFromFile(imagePath)
-		}
+	imagePath := fmt.Sprintf("./images/%s.png", player.ID)
+	if _, err := os.Stat(imagePath); err == nil {
+		img = canvas.NewImageFromFile(imagePath)
 	}
 	if img == nil {
 		img = canvas.NewImageFromResource(theme.AccountIcon())
